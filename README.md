@@ -1,0 +1,38 @@
+# RubiniteArabic — Arabic fan localization for *Rubinite*
+
+Unofficial Arabic translation for the game *Rubinite* by Cup Dog Games. The developer has allowed sharing it, but it is not official.
+
+Download: https://www.nexusmods.com/rubinite/mods/9
+
+This repository holds the full source of the mod, so the files in the release can be checked and rebuilt.
+
+## What the release contains
+
+| File | What it does |
+|---|---|
+| `RubiniteArabicLoader.dll` | A small Unity (Mono) plugin built from `loader/Loader.cs`. It loads the Arabic text and font, sets right-to-left layout, and swaps the title logo. It uses no network and does not touch DRM or saves. |
+| `Install.bat` → `installer/Install-RubiniteArabic.ps1` | Checks the game version by file hash, backs up the original files, then copies the mod files into the game folder. |
+| `Uninstall.bat` | Restores the backed-up original files. |
+| `Status.bat` | Shows whether the mod is installed. |
+| Fonts, `ar_display.json`, `logo_ar.png` | Data only: the Arabic font (built from Handjet, OFL), the translation, and the logo. |
+
+No game files or assets are included.
+
+## Layout
+
+- `loader/`: C# source of the loader DLL (`SelfTest.cs` is a dev-only test, compiled only with `SELFTEST`).
+- `installer/`: install, uninstall and status scripts, plus the supported-version list.
+- `translation/`: the Arabic text (`batches/*.json`, keyed by term index) and the glossary.
+- `tools/`: Python scripts for extracting terms, merging the translation, building the font, the logo and the package.
+- `font/`, `logo/`: font license and source hashes.
+- `docs/`: build steps, changelog, known issues and licenses.
+
+## Build
+
+See [docs/BUILD.md](docs/BUILD.md). In short: .NET SDK 8, then run `dotnet build loader -c Release` with the game's `Rubinite_Data/Managed` folder available for references. Then run `python tools/build_package.py`.
+
+## Licenses
+
+See [docs/LICENSES.md](docs/LICENSES.md). *Rubinite* and all its content belong to Cup Dog Games.
+
+Translation and code: LojiEXE.

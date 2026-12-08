@@ -1,0 +1,39 @@
+# Texts that get a heavier Arabic face (one I2 term key per line; '*' allowed once as a wildcard). Dialogue text is never listed.
+# Sections: [bold] = bold face, [semibold] = a lighter bold (about 15% lighter), [center] = page titles centred on their red ribbon (font unchanged).
+#           [pairflip] = "label: value" rows whose value is drawn right of the label in Arabic, [rowflip] = rows laid out by a HorizontalLayoutGroup that is reversed in Arabic.
+# Edit freely, then restart the game.
+[bold]
+Boss/BossName_*
+LevelMap/Map_*_Title
+General_Game
+UI/UI_Audio
+UI/UI_Graphic
+UI/UI_Controller
+UI/UI_KeyBoard
+UI/UI_Status
+UI/UI_Skill
+UI/UI_Charm
+UI/UI_Item
+UI/UI_Document
+UI/UI_Challenge Mission
+UI/UI_CreateItemMenuTitle
+Memory_Selection
+[semibold]
+CharacterName/*
+[center]
+UI/UI_Item
+UI/UI_Charm
+UI/UI_Skill
+UI/UI_Status
+UI/UI_Document
+
+[pairflip]
+UI/UI_花費時間_紀錄用
+UI/UI_受傷次數_紀錄用
+UI/UI_受傷次數
+UI/UI_使用消耗
+
+[rowflip]
+UI/UI_LastSaveTimeText1
+Intertitle/Intertitle_FullMoon_1
+Intertitle/Intertitle_BloodMoon_1
