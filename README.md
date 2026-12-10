@@ -15,7 +15,7 @@ This repository holds the full source of the mod, so the files in the release ca
 | Manual zip | The same files, already placed, for copying into the game folder by hand. |
 | Fonts, `ar_display.json`, `logo_ar.png` | Data only: the Arabic font (built from Handjet, OFL), the translation, and the logo. |
 
-No game files or assets are included.
+No game assets are included. The only game files in any release are the two small Unity config files in the manual zip, already patched with the one-line entry.
 
 ## Layout
 
