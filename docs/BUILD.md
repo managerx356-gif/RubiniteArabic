@@ -6,3 +6,4 @@
 5. Loader: `dotnet build src/loader -c Release` (references the game's `Managed` folder). Add `-p:DefineConstants=SELFTEST` for the dev-only render test.
 6. Package: `python tools/build_package.py`.
 Test only on a copy of the game (hardlinks + `steam_appid.txt`), never edit your Steam install by hand.
+7. Setup EXE: put the payload in `setup/payload.zip` (`Managed/RubiniteArabicLoader.dll` plus the `RubiniteArabic/` files: fonts, `ar_display.json`, `bold_terms.txt`, `logo_ar.png`, `tuning.json`, `VERSION.txt`), then `dotnet build setup -c Release`. Targets .NET Framework 4.8, so no runtime install is needed on Windows 10/11. Command line for testing: `RubiniteArabic-Setup.exe --install|--uninstall|--status --game "<game folder>"`.

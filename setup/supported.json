@@ -2,7 +2,7 @@
  "game": "Rubinite",
  "steam_appid": 1845250,
  "supported_build": {
-  "steam_buildid": "26734516",
+  "steam_buildid": "27284952",
   "unity": "6000.3.23f1"
  },
  "files": {
@@ -25,7 +25,7 @@
    "patch": false
   },
   "Rubinite_Data/Managed/Assembly-CSharp.dll": {
-   "original_sha256": "5eae3b4bd0ea703c8978a1e63d9f65fdefb7fd4c1036b92e847f526813893f23",
+   "original_sha256": "c81154ff35bb3ed11a1a7a52085a5a871f349054597f562edda00e2bea2b19d6",
    "patch": false
   },
   "Rubinite_Data/Managed/Assembly-CSharp-firstpass.dll": {
@@ -33,11 +33,11 @@
    "patch": false
   },
   "Rubinite_Data/globalgamemanagers": {
-   "original_sha256": "1179ba1a49c69141fe07011e89cc8656001de7e020443e77aaf2f98143ce2596",
+   "original_sha256": "e0573fed9a99dbddf158931ed4c24b3ed297ef3ec70039e49698784cc211af4c",
    "patch": false
   },
   "Rubinite_Data/resources.assets": {
-   "original_sha256": "7ed28432ed8fa53863a54a9582177c97edb744d52bc0e437a511da09e454457b",
+   "original_sha256": "fb31fa150a426eb456cf78e0cf3b61da74ef320086a603bd5e7d636389f42345",
    "patch": false
   }
  }

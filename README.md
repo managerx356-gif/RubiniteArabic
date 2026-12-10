@@ -11,9 +11,8 @@ This repository holds the full source of the mod, so the files in the release ca
 | File | What it does |
 |---|---|
 | `RubiniteArabicLoader.dll` | A small Unity (Mono) plugin built from `loader/Loader.cs`. It loads the Arabic text and font, sets right-to-left layout, and swaps the title logo. It uses no network and does not touch DRM or saves. |
-| `Install.bat` → `installer/Install-RubiniteArabic.ps1` | Checks the game version by file hash, backs up the original files, then copies the mod files into the game folder. |
-| `Uninstall.bat` | Restores the backed-up original files. |
-| `Status.bat` | Shows whether the mod is installed. |
+| `RubiniteArabic-Setup.exe` | Built from `setup/Program.cs`. Finds the game through Steam, backs up the two Unity config files it edits (`ScriptingAssemblies.json`, `RuntimeInitializeOnLoads.json`), adds one entry to each, and copies the mod files. Uninstall restores the backup. No admin rights, no network. |
+| Manual zip | The same files, already placed, for copying into the game folder by hand. |
 | Fonts, `ar_display.json`, `logo_ar.png` | Data only: the Arabic font (built from Handjet, OFL), the translation, and the logo. |
 
 No game files or assets are included.
@@ -21,7 +20,8 @@ No game files or assets are included.
 ## Layout
 
 - `loader/`: C# source of the loader DLL (`SelfTest.cs` is a dev-only test, compiled only with `SELFTEST`).
-- `installer/`: install, uninstall and status scripts, plus the supported-version list.
+- `setup/`: C# source of the setup EXE and the supported-build info.
+- `data/`: `bold_terms.txt` and `tuning.json` shipped with the mod.
 - `translation/`: the Arabic text (`batches/*.json`, keyed by term index) and the glossary.
 - `tools/`: Python scripts for extracting terms, merging the translation, building the font, the logo and the package.
 - `font/`, `logo/`: font license and source hashes.
@@ -29,7 +29,7 @@ No game files or assets are included.
 
 ## Build
 
-See [docs/BUILD.md](docs/BUILD.md). In short: .NET SDK 8, then run `dotnet build loader -c Release` with the game's `Rubinite_Data/Managed` folder available for references. Then run `python tools/build_package.py`.
+See [docs/BUILD.md](docs/BUILD.md). In short: .NET SDK 8, then run `dotnet build loader -c Release` with the game's `Rubinite_Data/Managed` folder available for references. Then run `python tools/build_package.py`, and build the setup EXE with `dotnet build setup -c Release`.
 
 ## Licenses
 

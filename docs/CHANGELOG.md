@@ -1,4 +1,8 @@
 # Changelog
+## 1.0.29
+* Supports the game update of 10 Dec 2026 (Steam build 27284952). The update added 2 texts (Half V-Sync, Unlimited frame rate), now translated: «نصف المزامنة العمودية», «بلا حد». All other texts are unchanged.
+* New single-file installer: RubiniteArabic-Setup.exe (no PowerShell). Finds the game through Steam, keeps a backup of the two files it edits, and restores them on uninstall. It no longer refuses to install after a game update: it adds its entry to whatever the current files are.
+* Manual-install zip (copy two folders into the game folder) for people who do not want to run an EXE.
 ## 1.0.28
 * Performance (real fix for the stutter): the 4x-per-second text pass took 13 ms on average (up to 24 ms) in gameplay. Texts whose state has not changed for 3 passes are now skipped.
 * Dialogue lines whose right-to-left flag the game resets (e.g. «...هناك شيء يُحمى» showed left-to-right) are corrected every frame.

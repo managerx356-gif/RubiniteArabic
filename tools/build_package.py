@@ -1,6 +1,6 @@
 import shutil, os, json, sys, subprocess
 sys.path.insert(0, "tools")
-VER = "1.0.28"
+VER = "1.0.29"
 OUT = f"package/RubiniteArabic-{VER}"
 shutil.rmtree(OUT, ignore_errors=True)
 if os.path.exists(f"package/RubiniteArabic-{VER}.zip"): os.remove(f"package/RubiniteArabic-{VER}.zip")
